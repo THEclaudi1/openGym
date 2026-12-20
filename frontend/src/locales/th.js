@@ -1044,6 +1044,7 @@ export default {
   'That file is empty': 'ไฟล์นั้นว่างเปล่า',
   'We don\'t recognise that file\'s columns. Check the docs for supported apps.': 'เราไม่รู้จักคอลัมน์ในไฟล์นั้น ดูรายชื่อแอปที่รองรับได้ในเอกสาร',
   'Nothing to import from that file': 'ไม่มีอะไรให้นำเข้าจากไฟล์นั้น',
+  'Some workout dates could not be read. For a custom CSV, use {0}.': 'ไม่สามารถอ่านวันที่ฝึกบางรายการได้ หากใช้ไฟล์ CSV ที่สร้างเอง ให้ใช้รูปแบบ {0}',
   // --- mobile build ---
   'Your data': 'ข้อมูลของคุณ',
   'All data stays on this phone': 'ข้อมูลทั้งหมดอยู่บนโทรศัพท์เครื่องนี้',

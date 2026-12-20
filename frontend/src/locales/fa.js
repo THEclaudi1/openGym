@@ -913,6 +913,7 @@ export default {
   "That file is empty": "آن فایل خالی است",
   "We don't recognise that file's columns. Check the docs for supported apps.": "ستون‌های این فایل شناسایی نشد. برای مشاهده برنامه‌های پشتیبانی‌شده، به مستندات مراجعه کنید.",
   "Nothing to import from that file": "چیزی برای وارد کردن از آن فایل وجود ندارد",
+  "Some workout dates could not be read. For a custom CSV, use {0}.": "برخی از تاریخ‌های تمرین قابل خواندن نبودند. در فایل CSV سفارشی از قالب {0} استفاده کنید.",
   "Your data": "داده‌های شما",
   "All data stays on this phone": "همه داده‌ها در این تلفن باقی می‌مانند",
   "Reminds you at this time on days that have a routine planned.": "در روزهایی که روتین تمرینی دارید، در این ساعت به شما یادآوری می‌کند.",

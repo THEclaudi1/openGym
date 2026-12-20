@@ -704,6 +704,7 @@ export default {
   'That file is empty': 'Aquest fitxer és buit',
   'We don\'t recognise that file\'s columns. Check the docs for supported apps.': 'No es reconeixen les columnes d\'aquest fitxer. Consulta la documentació per veure les apps compatibles.',
   'Nothing to import from that file': 'No hi ha res per importar des d\'aquest fitxer',
+  'Some workout dates could not be read. For a custom CSV, use {0}.': 'No s’han pogut llegir algunes dates d’entrenament. Si fas servir un CSV propi, utilitza {0}.',
   // --- import from Hevy API ---
   'Import from Hevy': 'Importa des de Hevy',
   'Pull your history with a Hevy Pro API key': 'Importa l\'historial amb una clau de l\'API de Hevy Pro',

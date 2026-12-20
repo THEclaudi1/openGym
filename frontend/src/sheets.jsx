@@ -757,7 +757,10 @@ export function importFromApp(file, onDone) {
     if (parsed.error === 'opengym') { toast(t('That’s an openGym backup or plan file. Use Import backup, or import it on the Plan screen.')); return }
     if (parsed.error) { toast(t("We don't recognise that file's columns. Check the docs for supported apps.")); return }
     if (parsed.kind === 'bodyweight' ? !parsed.bodyweight.length && !parsed.measurements?.length && !parsed.activities?.length : !parsed.workouts.length && !parsed.routines?.routines?.length) {
-      toast(t('Nothing to import from that file')); return
+      toast(parsed.kind === 'workouts' && parsed.unreadableDates > 0
+        ? t('Some workout dates could not be read. For a custom CSV, use {0}.', 'YYYY-MM-DD')
+        : t('Nothing to import from that file'))
+      return
     }
     const text = String(rd.result)
     ui().openSheet(close => <ImportSummary parsed={parsed} text={text} close={close} />)

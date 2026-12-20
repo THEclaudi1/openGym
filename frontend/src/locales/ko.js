@@ -1041,6 +1041,7 @@ export default {
   'That file is empty': '파일이 비어 있습니다',
   'We don\'t recognise that file\'s columns. Check the docs for supported apps.': '파일의 열을 알아볼 수 없습니다. 지원 앱은 문서를 확인하세요.',
   'Nothing to import from that file': '이 파일에서 가져올 내용이 없습니다',
+  'Some workout dates could not be read. For a custom CSV, use {0}.': '일부 운동 날짜를 읽을 수 없습니다. 직접 만든 CSV 파일에는 {0} 형식을 사용하세요.',
   // --- import from Hevy API ---
   'Import from Hevy': 'Hevy에서 가져오기',
   'Pull your history with a Hevy Pro API key': 'Hevy Pro API 키로 기록을 가져옵니다',

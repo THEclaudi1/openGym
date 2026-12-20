@@ -792,6 +792,7 @@ export default {
   "That file is empty": "ファイルが空です",
   "We don't recognise that file's columns. Check the docs for supported apps.": "ファイルの列を認識できません。対応アプリについてはドキュメントをご確認ください。",
   "Nothing to import from that file": "このファイルに取り込めるデータはありません",
+  "Some workout dates could not be read. For a custom CSV, use {0}.": "一部のワークアウトの日付を読み取れませんでした。自作のCSVファイルでは {0} 形式を使用してください。",
   "Import from Hevy": "Hevyからインポート",
   "Pull your history with a Hevy Pro API key": "Hevy ProのAPIキーで履歴を取得",
   "Pull your history with a Hevy Pro API key. The key is only used for this import and is not saved.": "Hevy ProのAPIキーで履歴を取得します。キーは今回のインポートにのみ使用し、保存しません。",

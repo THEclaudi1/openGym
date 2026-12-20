@@ -1088,6 +1088,7 @@ export default {
   'That file is empty': 'Soubor je prázdný',
   'We don\'t recognise that file\'s columns. Check the docs for supported apps.': 'Sloupce v tomto souboru nepoznáváme. Podporované aplikace najdeš v dokumentaci.',
   'Nothing to import from that file': 'Ze souboru není co importovat',
+  'Some workout dates could not be read. For a custom CSV, use {0}.': 'Některá data tréninků se nepodařilo načíst. Ve vlastním souboru CSV použijte formát {0}.',
   'Import from Hevy': 'Importovat z Hevy',
   'Pull your history with a Hevy Pro API key': 'Stáhni si historii pomocí API klíče Hevy Pro',
   'Pull your history with a Hevy Pro API key. The key is only used for this import and is not saved.': 'Stáhni si historii pomocí API klíče Hevy Pro. Klíč se použije jen pro tento import a neukládá se.',

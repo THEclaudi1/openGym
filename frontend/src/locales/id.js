@@ -1128,6 +1128,7 @@ export default {
   "That file is empty": "File itu kosong",
   "We don't recognise that file's columns. Check the docs for supported apps.": "Kami tidak mengenali kolom file tersebut. Periksa dokumen untuk aplikasi yang didukung.",
   "Nothing to import from that file": "Tidak ada yang perlu diimpor dari file itu",
+  "Some workout dates could not be read. For a custom CSV, use {0}.": "Beberapa tanggal latihan tidak dapat dibaca. Gunakan format {0} untuk CSV buatan sendiri.",
   "Import from Hevy": "Impor dari Hevy",
   "Pull your history with a Hevy Pro API key": "Tarik riwayatmu dengan API key Hevy Pro",
   "Pull your history with a Hevy Pro API key. The key is only used for this import and is not saved.": "Tarik riwayatmu dengan API key Hevy Pro. Key tersebut hanya digunakan untuk impor ini dan tidak disimpan.",

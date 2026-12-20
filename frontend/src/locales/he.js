@@ -922,6 +922,7 @@ export default {
   "That file is empty": "הקובץ ריק",
   "We don't recognise that file's columns. Check the docs for supported apps.": "לא זיהינו את העמודות בקובץ. אפשר לבדוק בתיעוד אילו אפליקציות נתמכות.",
   "Nothing to import from that file": "אין מה לייבא מהקובץ הזה",
+  "Some workout dates could not be read. For a custom CSV, use {0}.": "לא ניתן לקרוא חלק מתאריכי האימונים. בקובץ CSV משלך יש להשתמש בתבנית {0}.",
   "Your data": "הנתונים שלך",
   "All data stays on this phone": "כל הנתונים נשמרים בטלפון הזה",
   "Reminds you at this time on days that have a routine planned.": "תזכורת בשעה הזו בימים שמתוכננת בהם שגרה.",

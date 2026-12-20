@@ -1041,6 +1041,7 @@ export default {
   'That file is empty': '该文件是空的',
   'We don\'t recognise that file\'s columns. Check the docs for supported apps.': '我们认不出这个文件的列。支持的应用请查看文档。',
   'Nothing to import from that file': '该文件中没有可导入的内容',
+  'Some workout dates could not be read. For a custom CSV, use {0}.': '无法读取部分训练日期。自定义 CSV 文件请使用 {0} 格式。',
   // --- import from Hevy API ---
   'Import from Hevy': '从 Hevy 导入',
   'Pull your history with a Hevy Pro API key': '使用 Hevy Pro API 密钥拉取训练记录',

@@ -932,6 +932,7 @@ export default {
   'That file is empty': 'هذا الملف فارغ',
   'We don\'t recognise that file\'s columns. Check the docs for supported apps.': 'لا نتعرّف على أعمدة هذا الملف. راجع المستندات لمعرفة التطبيقات المدعومة.',
   'Nothing to import from that file': 'لا يوجد شيء لاستيراده من هذا الملف',
+  'Some workout dates could not be read. For a custom CSV, use {0}.': 'تعذّرت قراءة بعض تواريخ التمارين. استخدم {0} في ملف CSV مخصّص.',
   'Your data': 'بياناتك',
   'All data stays on this phone': 'جميع البيانات تبقى على هذا الهاتف',
   'Reminds you at this time on days that have a routine planned.': 'يذكّرك في هذا الوقت في الأيام التي تحتوي روتينًا مجدولًا.',

@@ -1041,6 +1041,7 @@ export default {
   'That file is empty': 'Bu dosya boş',
   'We don\'t recognise that file\'s columns. Check the docs for supported apps.': 'Bu dosyanın sütunlarını tanımıyoruz. Desteklenen uygulamalar için belgelere bak.',
   'Nothing to import from that file': 'Bu dosyada içe aktarılacak bir şey yok',
+  'Some workout dates could not be read. For a custom CSV, use {0}.': 'Bazı antrenman tarihleri okunamadı. Kendi oluşturduğun CSV dosyasında {0} biçimini kullan.',
   // --- import from Hevy API ---
   'Import from Hevy': 'Hevy’den içe aktar',
   'Pull your history with a Hevy Pro API key': 'Hevy Pro API anahtarıyla geçmişini çek',

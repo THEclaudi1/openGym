@@ -1044,6 +1044,7 @@ export default {
   'That file is empty': 'Ez a fájl üres',
   'We don\'t recognise that file\'s columns. Check the docs for supported apps.': 'Nem ismerjük fel a fájl oszlopait. A támogatott appokat lásd a dokumentációban.',
   'Nothing to import from that file': 'Ebből a fájlból nincs mit importálni',
+  'Some workout dates could not be read. For a custom CSV, use {0}.': 'Néhány edzésdátum nem olvasható. Saját CSV-fájlban a(z) {0} formátumot használd.',
   // --- mobile build ---
   'Your data': 'A te adataid',
   'All data stays on this phone': 'Minden adat ezen a telefonon marad',

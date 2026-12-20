@@ -1041,6 +1041,7 @@ export default {
   'That file is empty': 'वह फ़ाइल खाली है',
   'We don\'t recognise that file\'s columns. Check the docs for supported apps.': 'हम इस फ़ाइल के कॉलम नहीं पहचान पाए। समर्थित ऐप्स के लिए दस्तावेज़ देखें।',
   'Nothing to import from that file': 'उस फ़ाइल से आयात करने को कुछ नहीं',
+  'Some workout dates could not be read. For a custom CSV, use {0}.': 'कुछ वर्कआउट की तारीखें पढ़ी नहीं जा सकीं। अपनी CSV फ़ाइल में {0} फ़ॉर्मैट इस्तेमाल करें।',
   // --- import from Hevy API ---
   'Import from Hevy': 'Hevy से आयात करें',
   'Pull your history with a Hevy Pro API key': 'Hevy Pro API कुंजी से अपना इतिहास लाएँ',

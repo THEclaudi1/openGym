@@ -1061,6 +1061,7 @@ export default {
   'That file is empty': 'Filen är tom',
   'We don\'t recognise that file\'s columns. Check the docs for supported apps.': 'Vi känner inte igen filens kolumner. Se dokumentationen för appar som stöds.',
   'Nothing to import from that file': 'Inget att importera från filen',
+  'Some workout dates could not be read. For a custom CSV, use {0}.': 'Vissa träningsdatum gick inte att läsa. Använd formatet {0} i din egen CSV-fil.',
   // --- import from Hevy API ---
   'Import from Hevy': 'Importera från Hevy',
   'Pull your history with a Hevy Pro API key': 'Hämta din historik med en API-nyckel för Hevy Pro',

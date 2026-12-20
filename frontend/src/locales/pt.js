@@ -1041,6 +1041,7 @@ export default {
   'That file is empty': 'Esse ficheiro está vazio',
   'We don\'t recognise that file\'s columns. Check the docs for supported apps.': 'Não reconhecemos as colunas desse ficheiro. Vê na documentação as apps suportadas.',
   'Nothing to import from that file': 'Nada para importar desse ficheiro',
+  'Some workout dates could not be read. For a custom CSV, use {0}.': 'Não foi possível ler algumas datas de treino. Num CSV próprio, utiliza o formato {0}.',
   // --- import from Hevy API ---
   'Import from Hevy': 'Importar do Hevy',
   'Pull your history with a Hevy Pro API key': 'Traz o historial com uma chave API Hevy Pro',

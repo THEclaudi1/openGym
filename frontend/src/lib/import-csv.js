@@ -705,7 +705,7 @@ export function parseWorkoutRows(rows, map, source, { unit = 'kg', customEx = []
   // became and what the automatic match would make it, and what was left out on purpose.
   const autoOf = new Map()           // exact title -> the automatic match (null: your own)
   const stats = new Map()            // exact title -> { name, sets, sessions }
-  let excluded = 0, notesSeen = 0, effortSeen = 0
+  let excluded = 0, notesSeen = 0, effortSeen = 0, unreadableDates = 0
 
   // The export puts an apostrophe in front of a name a spreadsheet would run as a formula.
   const cell = (r, f) => {
@@ -721,8 +721,13 @@ export function parseWorkoutRows(rows, map, source, { unit = 'kg', customEx = []
   for (let i = 1; i < rows.length; i++) {
     const r = rows[i]
     const name = cell(r, 'exercise')
-    let when = parseWhen(cell(r, dateCol))
-    if (!name || !when) { skipped++; continue }
+    const date = cell(r, dateCol)
+    let when = parseWhen(date)
+    if (!name || !when) {
+      if (name && date && !when) unreadableDates++
+      skipped++
+      continue
+    }
     // Ours writes the day and the start apart, so a session that ran past midnight keeps its day.
     if (own && map.startTime !== undefined) {
       const st = parseWhen(cell(r, 'startTime'))
@@ -1078,7 +1083,7 @@ export function parseWorkoutRows(rows, map, source, { unit = 'kg', customEx = []
     matchedIds,
     matchedSets: matched,
     created: created.size, unmatchedNames: [...unmatched].sort(),
-    sets, skipped, warmups, fileUnit, mixedUnits, converted, rpeSets, rirSets,
+    sets, skipped, unreadableDates, warmups, fileUnit, mixedUnits, converted, rpeSets, rirSets,
     from: dates[0] || null, to: dates[dates.length - 1] || null,
     // For the summary's choices: every name with its match, what was left out, what could be.
     names: own ? [] : names, excluded, notesSeen, effortSeen,

@@ -1088,6 +1088,7 @@ export default {
   'That file is empty': 'Tệp đó trống',
   'We don\'t recognise that file\'s columns. Check the docs for supported apps.': 'Không nhận dạng được các cột trong tệp. Hãy kiểm tra tài liệu để biết các ứng dụng được hỗ trợ.',
   'Nothing to import from that file': 'Không có dữ liệu để nhập từ tệp đó',
+  'Some workout dates could not be read. For a custom CSV, use {0}.': 'Không đọc được ngày của một số buổi tập. Với tệp CSV tự tạo, hãy dùng định dạng {0}.',
   'Import from Hevy': 'Nhập từ Hevy',
   'Pull your history with a Hevy Pro API key': 'Tải lịch sử bằng khóa API Hevy Pro',
   'Pull your history with a Hevy Pro API key. The key is only used for this import and is not saved.': 'Tải lịch sử bằng khóa API Hevy Pro. Khóa này chỉ dùng cho lần nhập này và không được lưu lại.',

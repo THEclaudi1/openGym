@@ -1089,6 +1089,7 @@ export default {
   "That file is empty": "Tas failas tuščias",
   "We don't recognise that file's columns. Check the docs for supported apps.": "Nepavyko atpažinti šio failo stulpelių. Patikrinkite dokumentaciją dėl palaikomų programų.",
   "Nothing to import from that file": "Nėra ko importuoti iš šio failo",
+  "Some workout dates could not be read. For a custom CSV, use {0}.": "Kai kurių treniruočių datų nuskaityti nepavyko. Savo CSV faile naudokite formatą {0}.",
   "Import from Hevy": "Importuoti iš Hevy",
   "Pull your history with a Hevy Pro API key": "Atsisiųskite savo istoriją naudodami Hevy Pro API raktą",
   "Pull your history with a Hevy Pro API key. The key is only used for this import and is not saved.": "Atsisiųskite savo istoriją naudodami Hevy Pro API raktą. Raktas naudojamas tik šiam importui ir nėra saugomas.",

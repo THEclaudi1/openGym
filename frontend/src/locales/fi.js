@@ -1116,6 +1116,7 @@ export default {
   "That file is empty": "Tiedosto on tyhjä",
   "We don't recognise that file's columns. Check the docs for supported apps.": "Tiedoston sarakkeita ei tunnistettu. Katso tuetut sovellukset ohjeista.",
   "Nothing to import from that file": "Tiedostosta ei ole mitään tuotavaa",
+  "Some workout dates could not be read. For a custom CSV, use {0}.": "Joitakin harjoittelupäivämääriä ei voitu lukea. Käytä omassa CSV-tiedostossa muotoa {0}.",
   "Import from Hevy": "Tuo Hevystä",
   "Pull your history with a Hevy Pro API key": "Hae historiasi Hevy Pro -API-avaimella",
   "Pull your history with a Hevy Pro API key. The key is only used for this import and is not saved.": "Hae historiasi Hevy Pro -API-avaimella. Avainta käytetään vain tähän tuontiin, eikä sitä tallenneta.",

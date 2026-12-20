@@ -11,6 +11,32 @@ const CSV = [
   '2026/08/08,Bench Press,85,3,Working',
 ].join('\n')
 
+describe('CSV workout dates', () => {
+  const csv = (...rows) => ['date,exercise,weight kg,reps', ...rows].join('\n')
+
+  it('keeps rejected dates separate from missing exercises and blank dates', () => {
+    const result = parseWorkoutCSV(csv(
+      '21/08/26,Squat,120,5',
+      '21/08/26,,120,5',
+      ',Squat,120,5',
+    ))
+    expect(result.workouts).toHaveLength(0)
+    expect(result.skipped).toBe(3)
+    expect(result.unreadableDates).toBe(1)
+  })
+
+  it('keeps valid rows and does not count rows excluded by the date filter', () => {
+    const result = parseWorkoutCSV(csv(
+      '21/08/26,Squat,120,5',
+      '21/08/2026,Squat,120,5',
+      '2026-08-22,Squat,120,5',
+    ), { from: '2026-08-22' })
+    expect(result.unreadableDates).toBe(1)
+    expect(result.workouts).toHaveLength(1)
+    expect(result.from).toBe('2026-08-22')
+  })
+})
+
 describe('CSV warm-up provenance', () => {
   it('retains the imported warm-up phase and excludes it from topW', () => {
     const parsed = parseWorkoutCSV(CSV, { unit: 'kg' })

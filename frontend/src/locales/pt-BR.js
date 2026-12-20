@@ -1182,6 +1182,7 @@ export const PT_BR_OVERRIDES = {
   'We don\'t recognise that file\'s columns. Check the docs for supported apps.': 'Não reconhecemos as colunas desse arquivo. Confira a documentação dos apps compatíveis.',
   'That file is empty': 'Esse arquivo está vazio',
   'Nothing to import from that file': 'Não há nada para importar desse arquivo',
+  'Some workout dates could not be read. For a custom CSV, use {0}.': 'Não foi possível ler algumas datas de treino. Se você usa um CSV próprio, use o formato {0}.',
   // --- import from Hevy API ---
   'Import from Hevy': 'Importar do Hevy',
   'Pull your history with a Hevy Pro API key': 'Traga seu histórico com uma chave de API do Hevy Pro',
