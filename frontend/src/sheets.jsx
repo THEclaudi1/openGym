@@ -2569,10 +2569,10 @@ function ProgressionFields({ ex, mode, c, setC, routine, unit, perSide, bw, fall
           {freestyle && !c.prog ? t('Freestyle keeps the numbers you set. A rule picked here applies to this workout only.') : t(POLICY_DESC[active])}
         </div>
       </>}
-    {/* Double progression on a weighted exercise fills this row with four steppers; `cfgrow-4`
-        lets it wrap into two pairs on phones, where four abreast left the inputs a few px wide. */}
+    {/* Double and steady double progression on a weighted exercise fill this row with four steppers;
+        `cfgrow-4` lets it wrap into two pairs on phones, where four abreast left the inputs a few px wide. */}
     {weightless && active !== 'off' && <div className="small dim" style={{ marginBottom: 12 }}>{t('Nothing to add in weight here: it goes up in reps, then sets.')}</div>}
-    {(active !== 'off' || backoff) && (!weightless || climbsRange(active) || active === 'triple') && <div className={'row cfgrow' + ((active === 'double' && epleyEligible) || active === 'triple' ? ' cfgrow-4' : '')} style={{ marginBottom: 18 }}>
+    {(active !== 'off' || backoff) && (!weightless || climbsRange(active) || active === 'triple') && <div className={'row cfgrow' + (((active === 'double' || active === 'steady') && epleyEligible) || active === 'triple' ? ' cfgrow-4' : '')} style={{ marginBottom: 18 }}>
       {/* Under a training-max rule the step is the grid every share of the TM rounds to (and what
           "Add each cycle" starts from), so it says that (QA 1.4.7). */}
       {!weightless && <Stepper label={mode === 'time' ? t('Step (seconds)') : tmRule ? t('Round to ({0})', unit) : t('Step ({0})', unit)} value={inc}

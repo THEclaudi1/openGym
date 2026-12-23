@@ -36,10 +36,11 @@ describe('exercise configuration progression row', () => {
     act(() => { mounted.splice(0).forEach(root => root.unmount()) })
   })
 
-  it('marks the four-stepper double-progression row so it can wrap into pairs on phones', () => {
-    const { row } = renderConfig({ prog: 'double' })
+  it.each(['double', 'steady'])('marks the four-stepper %s-progression row so it can wrap into pairs on phones', (prog) => {
+    const { row } = renderConfig({ prog, repsMin: 10, reps: 13, deloadFactor: 0.9 })
     expect(row.querySelectorAll('.stp-w')).toHaveLength(4)
     expect(row.classList.contains('cfgrow-4')).toBe(true)
+    expect([...row.querySelectorAll('.num')].slice(1).map(input => Number(input.value))).toEqual([10, 13, 90])
   })
 
   it('leaves the shorter rows alone', () => {
@@ -47,12 +48,14 @@ describe('exercise configuration progression row', () => {
     const linear = renderConfig({ prog: 'linear' })
     expect(linear.row.querySelectorAll('.stp-w')).toHaveLength(2)
     expect(linear.row.classList.contains('cfgrow-4')).toBe(false)
-    // double on a body-weight exercise with nothing added: no Epley deload, and no weight Step
-    // either (#583), so just the rep range
-    const bw = renderConfig({ prog: 'double', weight: 0, bodyweight: true })
-    expect(bw.row).toBeUndefined()
-    const range = [...bw.host.querySelectorAll('.cfgrow')].find(r => r.querySelector('.stp-l')?.textContent === 'Reps from')
-    expect(range.querySelectorAll('.stp-w')).toHaveLength(2)
-    expect(range.classList.contains('cfgrow-4')).toBe(false)
+    // double and steady on a body-weight exercise with nothing added: no Epley deload,
+    // and no weight Step either (#583), so just the rep range
+    for (const prog of ['double', 'steady']) {
+      const bw = renderConfig({ prog, weight: 0, bodyweight: true })
+      expect(bw.row).toBeUndefined()
+      const range = [...bw.host.querySelectorAll('.cfgrow')].find(r => r.querySelector('.stp-l')?.textContent === 'Reps from')
+      expect(range.querySelectorAll('.stp-w')).toHaveLength(2)
+      expect(range.classList.contains('cfgrow-4')).toBe(false)
+    }
   })
 })
